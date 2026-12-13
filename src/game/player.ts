@@ -3,7 +3,7 @@ import { GameConfig } from './config';
 import { ModelAssetManager } from './models';
 import { ProceduralTextures } from './textures';
 
-export class HanLiPlayer {
+export class HeroPlayer {
   private readonly scene: THREE.Scene;
   private readonly modelManager: ModelAssetManager;
 
@@ -109,8 +109,8 @@ export class HanLiPlayer {
 
     // Temporary fallback figure while GLB downloads from CDN
     this.fallbackGroup = new THREE.Group();
-    const robeTex = ProceduralTextures.createHanLiRobeTexture();
-    const headTex = ProceduralTextures.createHanLiHeadTexture();
+    const robeTex = ProceduralTextures.createHeroRobeTexture();
+    const headTex = ProceduralTextures.createHeroHeadTexture();
     this.textures.push(robeTex, headTex);
 
     const bodyGeo = new THREE.BoxGeometry(0.82, 1.32, 0.58);
@@ -118,7 +118,7 @@ export class HanLiPlayer {
       map: robeTex,
       roughness: 0.72,
       metalness: 0.08,
-      emissive: new THREE.Color(0x0b3b24),
+      emissive: new THREE.Color(0x141d44),
       emissiveIntensity: 0.45,
     });
     const bodyMesh = new THREE.Mesh(bodyGeo, this.fallbackBodyMat);
@@ -172,7 +172,7 @@ export class HanLiPlayer {
 
     // Subtle emerald-jade cultivator tint without overwriting PBR albedo/normal textures
     for (const mat of this.gltfMaterials) {
-      mat.emissive.setHex(0x0a3822);
+      mat.emissive.setHex(0x141d44);
       mat.emissiveIntensity = 0.35;
     }
 
@@ -315,7 +315,7 @@ export class HanLiPlayer {
       );
       this.fallbackBodyMat.emissiveIntensity = 0.45 + this.hitFlash * 1.2;
     } else {
-      const emissiveHex = timeLawActive ? 0x3b2f08 : 0x0a3822;
+      const emissiveHex = timeLawActive ? 0x3b2f08 : 0x141d44;
       const emissivePower = 0.35 + this.castPulse * 0.65;
       for (const mat of this.gltfMaterials) {
         mat.emissive.setHex(emissiveHex);

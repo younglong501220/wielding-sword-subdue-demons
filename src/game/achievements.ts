@@ -19,12 +19,12 @@ export const ACHIEVEMENT_DEFINITIONS: AchievementDef[] = [
   {
     id: 'time_law_cast',
     title: '歲月真言',
-    description: '施展韓立「時間法則」操控妖獸流速',
+    description: '施展沈青川「時間法則」操控妖獸流速',
   },
   {
     id: 'full_array_108',
     title: '萬劍歸宗',
-    description: '展開 108 把滿配青竹蜂雲劍陣',
+    description: '展開 108 把滿配碧竹流雲劍陣',
   },
 ];
 

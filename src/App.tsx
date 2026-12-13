@@ -229,7 +229,7 @@ export default function App() {
         <div className="flex-[1.55] bg-[#0a1016]/88 border border-[#58fcec]/28 rounded-xl px-4 py-2.5 shadow-[0_8px_28px_rgba(0,0,0,0.48)] flex flex-col justify-center gap-1.5">
           <div className="flex items-baseline justify-between gap-2">
             <span className="text-xs tracking-wider text-[#8ea9a8] whitespace-nowrap">
-              韓立生命值
+              沈青川生命值
             </span>
             <span
               className={`text-sm font-bold tabular-nums whitespace-nowrap ${
@@ -360,7 +360,7 @@ export default function App() {
             <div className="flex items-center gap-2">
               <span
                 className="flex items-center gap-1 text-xs text-[#ffd84d] whitespace-nowrap shrink-0"
-                title="韓立時間法則：操控妖獸移動與動作流速 (快捷鍵 T 或右鍵)"
+                title="沈青川時間法則：操控妖獸移動與動作流速 (快捷鍵 T 或右鍵)"
               >
                 <Clock className="w-3.5 h-3.5" />
                 <span>時間法則</span>
@@ -607,7 +607,7 @@ export default function App() {
               陣破靈竭
             </div>
             <h2 className="text-3xl font-extrabold tracking-wider text-[#e8f7f5] mb-6">
-              韓立重傷遁走
+              沈青川重傷遁走
             </h2>
 
             <div className="grid grid-cols-2 gap-3 mb-6">

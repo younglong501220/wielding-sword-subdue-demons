@@ -13,7 +13,7 @@ import { EnemyManager } from './enemies';
 import { LightningArcSystem } from './lightning';
 import { ModelAssetManager } from './models';
 import { BillboardParticleSystem } from './particles';
-import { HanLiPlayer } from './player';
+import { HeroPlayer } from './player';
 import { SceneManager } from './scene';
 import { SwordFormation } from './swords';
 
@@ -32,7 +32,7 @@ export class GameEngine {
   private readonly particles: BillboardParticleSystem;
   private readonly lightning: LightningArcSystem;
   private readonly damageText: DamageTextSystem;
-  private readonly player: HanLiPlayer;
+  private readonly player: HeroPlayer;
   private readonly swordFormation: SwordFormation;
   private readonly enemyMgr: EnemyManager;
   public readonly sound: SoundEngine;
@@ -75,7 +75,7 @@ export class GameEngine {
     );
     this.lightning = new LightningArcSystem(this.sceneMgr.scene, 96);
     this.damageText = new DamageTextSystem(this.sceneMgr.scene);
-    this.player = new HanLiPlayer(this.sceneMgr.scene, this.modelManager);
+    this.player = new HeroPlayer(this.sceneMgr.scene, this.modelManager);
     this.swordFormation = new SwordFormation(
       this.sceneMgr.scene,
       this.particles,

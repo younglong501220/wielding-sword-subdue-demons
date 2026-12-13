@@ -1,6 +1,5 @@
 {
-  "name": "3D 御劍伏魔錄",
-  "description": "3D 御劍伏魔錄 — 青元劍訣・辟邪神雷，3D 立體軌道劍陣與妖獸伏魔動作遊戲。",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "name": "3D 御劍伏魔錄 — 青霄劍訣・破魔天雷",
+  "description": "原創 3D 立體軌道劍陣與妖獸伏魔動作遊戲：飛劍護體、天雷轟擊、時間法則與成就系統。",
+  "requestFramePermissions": []
 }

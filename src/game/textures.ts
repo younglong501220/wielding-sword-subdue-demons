@@ -57,24 +57,24 @@ export const ProceduralTextures = {
     return tex;
   },
 
-  createHanLiRobeTexture(): THREE.CanvasTexture {
+  createHeroRobeTexture(): THREE.CanvasTexture {
     const canvas = document.createElement('canvas');
     canvas.width = 16;
     canvas.height = 24;
     const ctx = canvas.getContext('2d')!;
 
-    ctx.fillStyle = '#196f3d';
+    ctx.fillStyle = '#1b2140';
     ctx.fillRect(0, 0, 16, 24);
-    ctx.fillStyle = '#27ae60';
+    ctx.fillStyle = '#2e3f7a';
     ctx.fillRect(2, 2, 12, 10);
-    ctx.fillStyle = '#145a32';
+    ctx.fillStyle = '#11162e';
     ctx.fillRect(0, 0, 2, 24);
     ctx.fillRect(14, 0, 2, 24);
-    ctx.fillStyle = '#82e0aa';
+    ctx.fillStyle = '#c7d2f0';
     ctx.fillRect(5, 1, 2, 6);
     ctx.fillRect(7, 3, 2, 6);
     ctx.fillRect(9, 1, 2, 6);
-    ctx.fillStyle = '#f1c40f';
+    ctx.fillStyle = '#dfe6ee';
     ctx.fillRect(1, 13, 14, 2);
     ctx.fillStyle = '#58fcec';
     ctx.fillRect(7, 13, 2, 2);
@@ -86,7 +86,7 @@ export const ProceduralTextures = {
     return tex;
   },
 
-  createHanLiHeadTexture(): THREE.CanvasTexture {
+  createHeroHeadTexture(): THREE.CanvasTexture {
     const canvas = document.createElement('canvas');
     canvas.width = 16;
     canvas.height = 16;
